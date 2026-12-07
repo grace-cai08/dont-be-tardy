@@ -23,5 +23,5 @@ These instructions assume that the user already has the Arduino IDE installed, P
 Not everyone takes the Northbound M4 at the Columbus Ave/Cathedral Pkwy station every day. Here is how to customize the system to display transit information for any MTA bus line:
 1. If you don't already know the stopcode of your given stop, go to [https://bustime.mta.info/](https://bustime.mta.info/). Search any stop either by name or by bus line, and copy the number next to `Stopcode`.
 2. Paste that number after `"&MonitoringRef="` at line 74. Delete the original number that was there.
-3. If your stop services more than one direction, indicate the one you would like to receive notifications for after `"&DirectionRef=" at line 75. `0` filters for northbound, and `1` filters for southbound.
+3. If your stop services more than one direction, indicate the one you would like to receive notifications for after `"&DirectionRef="` at line 75. `0` filters for northbound, and `1` filters for southbound.
 For more information see the MTA Bus Time API's [Stop Monitoring page](https://bustime.mta.info/developers/siri/stop-monitoring/).
