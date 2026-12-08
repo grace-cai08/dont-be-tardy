@@ -23,7 +23,7 @@ These instructions assume that the user already has the Arduino IDE installed, P
 Printing the custom enclosure:
 1. Download `custom-enclosure.stl` and `custom-servo.stl` from the `3d-models` folder.
 2. Upload them to any 3D printing and slicer software. (I used Ultimaker Cura)
-3. `custom-servo` can be printed as-is.
+3. `custom-servo` can be printed as-is. Make sure that its flat face (the face that isn't going to be facing the servo motor) is on the bottom.
 4. `custom-enclosure.stl` requires supports, so turn that on prior to printing.
 ## Customization
 Not everyone takes the Northbound M4 at the Columbus Ave/Cathedral Pkwy station every day. Here is how to customize the system to display transit information for any MTA bus line:
