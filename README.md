@@ -1,7 +1,7 @@
 # Don't Be Tardy!
 A tangible notification system that uses servo horn movement to indicate how soon the next chosen MTA bus is arriving at a given stop.
 
-(insert preview)
+![Mini bus stop with running girl next to it](./preview.gif)
 
 ## Required Components
 - ESP32
